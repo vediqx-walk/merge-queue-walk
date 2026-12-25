@@ -2,6 +2,4 @@
 export const checkout = {
   label: "Pay",
   currency: "EUR",
-  // MADE UP. It stays on the server: the page gets only what build.mjs picks.
-  paymentKey: ["sk", "live", "madeupforwalk1500only00"].join("_"),
 };
